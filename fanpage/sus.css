@@ -108,6 +108,13 @@ body {
   opacity: 0.9; 
 }
 
+.center-box ul {
+  margin: 10px 0 0 20px;
+  padding: 0;
+  list-style-type: disc;
+  font-size: 15px;
+  line-height: 1.6;
+}
 
 
 .card-right {
@@ -173,10 +180,6 @@ body {
 .s {
   order-bottom: 1px solid rgba(255, 255, 255, 0.3);
 
-}
-
-.card-left .song:last-child {
-  # border-bottom: none; 
 }
 
 .card-left .song a {
